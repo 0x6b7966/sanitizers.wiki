@@ -1,16 +1,16 @@
-AddressSanitizer
-chefmax edited this page on 15 May · 29 revisions
-Introduction
-AddressSanitizer (aka ASan) is a memory error detector for C/C++. It finds:
+# AddressSanitizer
 
+## Introduction
+AddressSanitizer (aka ASan) is a memory error detector for C/C++. It finds:
 Use after free (dangling pointer dereference)
 Heap buffer overflow
 Stack buffer overflow
 Global buffer overflow
 Use after return
 Use after scope
-Initialization order bugs
-Memory leaks
+
+### Initialization order bugs
+### Memory leaks
 This tool is very fast. The average slowdown of the instrumented program is ~2x (see AddressSanitizerPerformanceNumbers).
 
 The tool consists of a compiler instrumentation module (currently, an LLVM pass) and a run-time library which replaces the malloc function.
